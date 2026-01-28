@@ -44,7 +44,7 @@ The approach is intentionally kept simple to ensure reliability and ease of adop
 ---
 
 ## 🔗 Live Demo
-[Add Live Hosted Link Here]
+[https://mini-healthcare-support-rosy.vercel.app/]
 
 ## 📂 Source Code
-[Add GitHub Repository Link Here]
+[https://github.com/sudheerxdev/mini-healthcare-support]
