@@ -1,17 +1,50 @@
-# React + Vite
+# 🩺 Mini Healthcare Support Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
+This project is a concept-level healthcare support web application designed for NGOs to efficiently collect and organize patient support requests.
 
-Currently, two official plugins are available:
+The focus of this assignment is clarity, usability, and real-world NGO workflows rather than technical complexity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Problem Context
+Healthcare NGOs often receive multiple patient requests daily. Manually reviewing and prioritizing them can delay support for urgent cases.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 💡 Proposed Solution
+A simple web application that allows patients or beneficiaries to submit support requests, combined with an automation-based system that helps NGOs quickly identify priority cases.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# mini-healthcare-support
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** React
+- **Styling:** Tailwind CSS
+- **Automation Logic:** JavaScript (rule-based)
+- **Hosting:** Vercel
+
+---
+
+## 🤖 AI-Inspired Automation Concept
+The app includes a **Smart Request Triage** feature that automatically:
+- Generates a one-line issue summary
+- Assigns a priority level (Low / Medium / High)
+
+This is implemented using rule-based logic to simulate how AI systems assist NGOs in triaging healthcare requests.  
+The approach is intentionally kept simple to ensure reliability and ease of adoption.
+
+---
+
+## 🌍 NGO Use Case
+- Faster identification of urgent healthcare needs
+- Reduced manual sorting of requests
+- Improved response time for critical cases
+- Better organization of patient support data
+
+---
+
+## 🔗 Live Demo
+[Add Live Hosted Link Here]
+
+## 📂 Source Code
+[Add GitHub Repository Link Here]
